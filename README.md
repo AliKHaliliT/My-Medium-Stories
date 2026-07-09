@@ -19,6 +19,11 @@ Happy reading! ✨
 
 ## All Stories
 
+- [Don’t Explain Your Architecture to the AI. Hand It One.](https://medium.com/@ali.khalili.t98/dont-explain-your-architecture-to-the-ai-hand-it-one-d7b8cde045ab)
+  - Topics: Artificial Intelligence, Software Architecture, Programming, Software Engineering, AI Coding
+  - Complementary Material(s): [My-Styles](https://github.com/AliKHaliliT/My-Styles)
+  - Date: July 9, 2026
+
 - [The Mystery With No Answer Key and the Machine That Sounds Right](https://medium.com/@ali.khalili.t98/the-mystery-with-no-answer-key-and-the-machine-that-sounds-right-72ace258190f)
   - Topics: Artificial Intelligence, Technology, Large Language Models, Puzzles, AI Hallucinations
   - Date: June 30, 2026
