@@ -19,6 +19,10 @@ Happy reading! ✨
 
 ## All Stories
 
+- [A Green Checkmark Is Not a Proof](https://medium.com/@ali.khalili.t98/a-green-checkmark-is-not-a-proof-b13c2de125f8)
+  - Topics: Artificial Intelligence, Agentic AI, Cybersecurity, Software Engineering, AI Coding
+  - Date: December 29, 2026
+
 - [Don’t Explain Your Architecture to the AI. Hand It One.](https://medium.com/@ali.khalili.t98/dont-explain-your-architecture-to-the-ai-hand-it-one-d7b8cde045ab)
   - Topics: Artificial Intelligence, Software Architecture, Programming, Software Engineering, AI Coding
   - Complementary Material(s): [My-Styles](https://github.com/AliKHaliliT/My-Styles)
