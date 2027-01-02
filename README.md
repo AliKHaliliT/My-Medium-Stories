@@ -21,7 +21,7 @@ Happy reading! ✨
 
 - [The Notebook That Never Existed](https://medium.com/@ali.khalili.t98/the-notebook-that-never-existed-287c59cecc6a)
   - Topics: Artificial Intelligence, Large Language Models, Writing, Literature, Technology
-  - Complementary Material(s): [Pages, Questions, and Answers](https://github.com/AliKHaliliT/My-Medium-Stories/tree/main/The-Notebook-That-Never-Existed)
+  - Complementary Material(s): [The Notebook That Never Existed](https://github.com/AliKHaliliT/The-Notebook-That-Never-Existed)
   - Date: January 2, 2027
 
 - [A Green Checkmark Is Not a Proof](https://medium.com/@ali.khalili.t98/a-green-checkmark-is-not-a-proof-b13c2de125f8)
